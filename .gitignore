@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+
+# Never commit credentials. The server stores its API key in the OS config
+# directory, not the repo, but these guard against a stray local copy.
+.env
+.env.*
+config.json
+*.key

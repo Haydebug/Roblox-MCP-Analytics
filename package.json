@@ -1,0 +1,41 @@
+{
+  "name": "roblox-analytics-mcp",
+  "version": "0.1.0",
+  "description": "A local MCP server that lets AI agents read Roblox experience analytics via the Open Cloud Analytics Query API.",
+  "type": "module",
+  "bin": {
+    "roblox-analytics-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/cli.js",
+    "generate:catalog": "node scripts/generate-catalog.mjs",
+    "test": "npm run build && node test/run.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "roblox",
+    "open-cloud",
+    "analytics",
+    "claude"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "env-paths": "^3.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  }
+}
